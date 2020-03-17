@@ -5,5 +5,5 @@ Some of the sites seem to be dead, but I'll try to dig into that. I'd
 also like to add some new code and new interfaces to build on what they 
 have done.  
 
-Please contribute!
+Please contribute! Please help keep Morse/Telegraph alive!
 
