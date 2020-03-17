@@ -7,5 +7,8 @@ have done.
 
 I have a feeling that most Morse/Telegraph experts have no clue what GitHub is - so if you know of both, please help spread the word and help the Morse/Telegraph experts learn about GitHub and how we can share on it.
 
+Please try my Morse-Code translater and let me know what you think. If you are a Python coder, submit improvements/additions. If you are a Morse/Telegraph enthusiast say what can be done to make it easier to use. 
+
 Please contribute! Please help keep Morse/Telegraph alive!
+
 
