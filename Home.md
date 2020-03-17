@@ -1,0 +1,9 @@
+Welcome to the MorseCodeTranslate wiki!
+
+There are a few Morse-Code/Telegraph sites that I plan to link to here.  
+Some of the sites seem to be dead, but I'll try to dig into that. I'd 
+also like to add some new code and new interfaces to build on what they 
+have done.  
+
+Please contribute!
+
